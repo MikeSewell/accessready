@@ -132,7 +132,7 @@ runs:
     # summary page whether or not there is a pull request.
     - name: Summarize
       if: always() && steps.audit.outputs.json != ''
-      uses: actions/github-script@v7
+      uses: actions/github-script@v9
       env:
         RESULT: ${{ steps.audit.outputs.json }}
         EXIT_CODE: ${{ steps.audit.outputs.exit-code }}
